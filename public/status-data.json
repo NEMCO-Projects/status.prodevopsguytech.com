@@ -1,17 +1,11 @@
 {
-  "timestamp": "2026-12-31T13:47:11.751Z",
+  "timestamp": "2026-12-31T23:02:33.181Z",
   "overall": "outage",
   "metrics": {
     "status": "outage",
-    "operationalPercentage": 60,
-    "averageResponseTime": 766,
+    "operationalPercentage": 70,
+    "averageResponseTime": 573,
     "sitesWithIssues": [
-      {
-        "id": "cloud",
-        "name": "Cloud Blog",
-        "status": "degraded",
-        "statusText": "Slow Response"
-      },
       {
         "id": "docker2k8s",
         "name": "Docker to Kubernetes",
@@ -43,9 +37,9 @@
       "status": "operational",
       "statusText": "Operational",
       "statusCode": 200,
-      "responseTime": 355,
+      "responseTime": 284,
       "error": null,
-      "lastChecked": "2026-12-31T13:47:08.034Z"
+      "lastChecked": "2026-12-31T23:02:32.156Z"
     },
     {
       "id": "docs",
@@ -56,9 +50,9 @@
       "status": "operational",
       "statusText": "Operational",
       "statusCode": 200,
-      "responseTime": 1365,
+      "responseTime": 1275,
       "error": null,
-      "lastChecked": "2026-12-31T13:47:09.062Z"
+      "lastChecked": "2026-12-31T23:02:33.179Z"
     },
     {
       "id": "repos",
@@ -69,9 +63,9 @@
       "status": "operational",
       "statusText": "Operational",
       "statusCode": 200,
-      "responseTime": 363,
+      "responseTime": 324,
       "error": null,
-      "lastChecked": "2026-12-31T13:47:08.061Z"
+      "lastChecked": "2026-12-31T23:02:32.231Z"
     },
     {
       "id": "jobs",
@@ -82,9 +76,9 @@
       "status": "operational",
       "statusText": "Operational",
       "statusCode": 200,
-      "responseTime": 431,
+      "responseTime": 390,
       "error": null,
-      "lastChecked": "2026-12-31T13:47:08.130Z"
+      "lastChecked": "2026-12-31T23:02:32.298Z"
     },
     {
       "id": "blog",
@@ -95,9 +89,9 @@
       "status": "operational",
       "statusText": "Operational",
       "statusCode": 200,
-      "responseTime": 1302,
+      "responseTime": 523,
       "error": null,
-      "lastChecked": "2026-12-31T13:47:09.001Z"
+      "lastChecked": "2026-12-31T23:02:32.432Z"
     },
     {
       "id": "cloud",
@@ -105,12 +99,12 @@
       "url": "https://cloud.prodevopsguytech.com",
       "icon": "☁️",
       "description": "Cloud architecture & implementation guides",
-      "status": "degraded",
-      "statusText": "Slow Response",
+      "status": "operational",
+      "statusText": "Operational",
       "statusCode": 200,
-      "responseTime": 4049,
+      "responseTime": 624,
       "error": null,
-      "lastChecked": "2026-12-31T13:47:11.750Z"
+      "lastChecked": "2026-12-31T23:02:32.534Z"
     },
     {
       "id": "docker2k8s",
@@ -121,9 +115,9 @@
       "status": "degraded",
       "statusText": "Client Error",
       "statusCode": 403,
-      "responseTime": 655,
+      "responseTime": 473,
       "error": null,
-      "lastChecked": "2026-12-31T13:47:08.355Z"
+      "lastChecked": "2026-12-31T23:02:32.384Z"
     },
     {
       "id": "devopslab",
@@ -134,9 +128,9 @@
       "status": "outage",
       "statusText": "Connection Failed",
       "statusCode": null,
-      "responseTime": 523,
+      "responseTime": 277,
       "error": "getaddrinfo ENOTFOUND www.devops-engineering.site",
-      "lastChecked": "2026-12-31T13:47:08.224Z"
+      "lastChecked": "2026-12-31T23:02:32.189Z"
     },
     {
       "id": "toolguides",
@@ -147,9 +141,9 @@
       "status": "outage",
       "statusText": "Connection Failed",
       "statusCode": null,
-      "responseTime": 544,
+      "responseTime": 321,
       "error": "getaddrinfo ENOTFOUND www.devopsguides.site",
-      "lastChecked": "2026-12-31T13:47:08.245Z"
+      "lastChecked": "2026-12-31T23:02:32.234Z"
     },
     {
       "id": "cheatsheet",
@@ -160,19 +154,15 @@
       "status": "operational",
       "statusText": "Operational",
       "statusCode": 200,
-      "responseTime": 779,
+      "responseTime": 592,
       "error": null,
-      "lastChecked": "2026-12-31T13:47:08.481Z"
+      "lastChecked": "2026-12-31T23:02:32.506Z"
     }
   ],
-  "lastChecked": "2026-12-31T13:47:11.751Z",
+  "lastChecked": "2026-12-31T23:02:33.181Z",
   "historical": {
     "hourly": {
       "projects": {
-        "2026-12-30T13": {
-          "status": "operational",
-          "responseTime": 461
-        },
         "2026-12-30T23": {
           "status": "operational",
           "responseTime": 334
@@ -184,13 +174,13 @@
         "2026-12-31T13": {
           "status": "operational",
           "responseTime": 355
+        },
+        "2026-12-31T23": {
+          "status": "operational",
+          "responseTime": 284
         }
       },
       "docs": {
-        "2026-12-30T13": {
-          "status": "operational",
-          "responseTime": 2329
-        },
         "2026-12-30T23": {
           "status": "operational",
           "responseTime": 1219
@@ -202,13 +192,13 @@
         "2026-12-31T13": {
           "status": "operational",
           "responseTime": 1365
+        },
+        "2026-12-31T23": {
+          "status": "operational",
+          "responseTime": 1275
         }
       },
       "repos": {
-        "2026-12-30T13": {
-          "status": "operational",
-          "responseTime": 637
-        },
         "2026-12-30T23": {
           "status": "operational",
           "responseTime": 470
@@ -220,13 +210,13 @@
         "2026-12-31T13": {
           "status": "operational",
           "responseTime": 363
+        },
+        "2026-12-31T23": {
+          "status": "operational",
+          "responseTime": 324
         }
       },
       "jobs": {
-        "2026-12-30T13": {
-          "status": "operational",
-          "responseTime": 559
-        },
         "2026-12-30T23": {
           "status": "operational",
           "responseTime": 387
@@ -238,13 +228,13 @@
         "2026-12-31T13": {
           "status": "operational",
           "responseTime": 431
+        },
+        "2026-12-31T23": {
+          "status": "operational",
+          "responseTime": 390
         }
       },
       "blog": {
-        "2026-12-30T13": {
-          "status": "operational",
-          "responseTime": 578
-        },
         "2026-12-30T23": {
           "status": "operational",
           "responseTime": 574
@@ -256,13 +246,13 @@
         "2026-12-31T13": {
           "status": "operational",
           "responseTime": 1302
+        },
+        "2026-12-31T23": {
+          "status": "operational",
+          "responseTime": 523
         }
       },
       "cloud": {
-        "2026-12-30T13": {
-          "status": "operational",
-          "responseTime": 623
-        },
         "2026-12-30T23": {
           "status": "operational",
           "responseTime": 983
@@ -274,13 +264,13 @@
         "2026-12-31T13": {
           "status": "degraded",
           "responseTime": 4049
+        },
+        "2026-12-31T23": {
+          "status": "operational",
+          "responseTime": 624
         }
       },
       "docker2k8s": {
-        "2026-12-30T13": {
-          "status": "degraded",
-          "responseTime": 677
-        },
         "2026-12-30T23": {
           "status": "degraded",
           "responseTime": 585
@@ -292,13 +282,13 @@
         "2026-12-31T13": {
           "status": "degraded",
           "responseTime": 655
+        },
+        "2026-12-31T23": {
+          "status": "degraded",
+          "responseTime": 473
         }
       },
       "devopslab": {
-        "2026-12-30T13": {
-          "status": "outage",
-          "responseTime": 374
-        },
         "2026-12-30T23": {
           "status": "outage",
           "responseTime": 334
@@ -310,13 +300,13 @@
         "2026-12-31T13": {
           "status": "outage",
           "responseTime": 523
+        },
+        "2026-12-31T23": {
+          "status": "outage",
+          "responseTime": 277
         }
       },
       "toolguides": {
-        "2026-12-30T13": {
-          "status": "outage",
-          "responseTime": 385
-        },
         "2026-12-30T23": {
           "status": "outage",
           "responseTime": 359
@@ -328,13 +318,13 @@
         "2026-12-31T13": {
           "status": "outage",
           "responseTime": 544
+        },
+        "2026-12-31T23": {
+          "status": "outage",
+          "responseTime": 321
         }
       },
       "cheatsheet": {
-        "2026-12-30T13": {
-          "status": "operational",
-          "responseTime": 801
-        },
         "2026-12-30T23": {
           "status": "operational",
           "responseTime": 801
@@ -346,6 +336,10 @@
         "2026-12-31T13": {
           "status": "operational",
           "responseTime": 779
+        },
+        "2026-12-31T23": {
+          "status": "operational",
+          "responseTime": 592
         }
       }
     },
@@ -415,13 +409,13 @@
           "avgResponseTime": 397
         },
         "2026-12-31": {
-          "checks": 2,
-          "operational": 2,
+          "checks": 3,
+          "operational": 3,
           "degraded": 0,
           "outage": 0,
-          "totalResponseTime": 653,
+          "totalResponseTime": 937,
           "uptime": 100,
-          "avgResponseTime": 327
+          "avgResponseTime": 312
         }
       },
       "docs": {
@@ -489,13 +483,13 @@
           "avgResponseTime": 1627
         },
         "2026-12-31": {
-          "checks": 2,
-          "operational": 2,
+          "checks": 3,
+          "operational": 3,
           "degraded": 0,
           "outage": 0,
-          "totalResponseTime": 2680,
+          "totalResponseTime": 3955,
           "uptime": 100,
-          "avgResponseTime": 1340
+          "avgResponseTime": 1318
         }
       },
       "repos": {
@@ -563,13 +557,13 @@
           "avgResponseTime": 560
         },
         "2026-12-31": {
-          "checks": 2,
-          "operational": 2,
+          "checks": 3,
+          "operational": 3,
           "degraded": 0,
           "outage": 0,
-          "totalResponseTime": 790,
+          "totalResponseTime": 1114,
           "uptime": 100,
-          "avgResponseTime": 395
+          "avgResponseTime": 371
         }
       },
       "jobs": {
@@ -637,13 +631,13 @@
           "avgResponseTime": 503
         },
         "2026-12-31": {
-          "checks": 2,
-          "operational": 2,
+          "checks": 3,
+          "operational": 3,
           "degraded": 0,
           "outage": 0,
-          "totalResponseTime": 865,
+          "totalResponseTime": 1255,
           "uptime": 100,
-          "avgResponseTime": 433
+          "avgResponseTime": 418
         }
       },
       "blog": {
@@ -711,13 +705,13 @@
           "avgResponseTime": 603
         },
         "2026-12-31": {
-          "checks": 2,
-          "operational": 2,
+          "checks": 3,
+          "operational": 3,
           "degraded": 0,
           "outage": 0,
-          "totalResponseTime": 2022,
+          "totalResponseTime": 2545,
           "uptime": 100,
-          "avgResponseTime": 1011
+          "avgResponseTime": 848
         }
       },
       "cloud": {
@@ -785,13 +779,13 @@
           "avgResponseTime": 756
         },
         "2026-12-31": {
-          "checks": 2,
-          "operational": 1,
+          "checks": 3,
+          "operational": 2,
           "degraded": 1,
           "outage": 0,
-          "totalResponseTime": 4711,
-          "uptime": 50,
-          "avgResponseTime": 2356
+          "totalResponseTime": 5335,
+          "uptime": 67,
+          "avgResponseTime": 1778
         }
       },
       "docker2k8s": {
@@ -859,13 +853,13 @@
           "avgResponseTime": 771
         },
         "2026-12-31": {
-          "checks": 2,
+          "checks": 3,
           "operational": 0,
-          "degraded": 2,
+          "degraded": 3,
           "outage": 0,
-          "totalResponseTime": 1596,
+          "totalResponseTime": 2069,
           "uptime": 0,
-          "avgResponseTime": 798
+          "avgResponseTime": 690
         }
       },
       "devopslab": {
@@ -933,13 +927,13 @@
           "avgResponseTime": 379
         },
         "2026-12-31": {
-          "checks": 2,
+          "checks": 3,
           "operational": 0,
           "degraded": 0,
-          "outage": 2,
-          "totalResponseTime": 894,
+          "outage": 3,
+          "totalResponseTime": 1171,
           "uptime": 0,
-          "avgResponseTime": 447
+          "avgResponseTime": 390
         }
       },
       "toolguides": {
@@ -1007,13 +1001,13 @@
           "avgResponseTime": 404
         },
         "2026-12-31": {
-          "checks": 2,
+          "checks": 3,
           "operational": 0,
           "degraded": 0,
-          "outage": 2,
-          "totalResponseTime": 946,
+          "outage": 3,
+          "totalResponseTime": 1267,
           "uptime": 0,
-          "avgResponseTime": 473
+          "avgResponseTime": 422
         }
       },
       "cheatsheet": {
@@ -1081,13 +1075,13 @@
           "avgResponseTime": 818
         },
         "2026-12-31": {
-          "checks": 2,
-          "operational": 2,
+          "checks": 3,
+          "operational": 3,
           "degraded": 0,
           "outage": 0,
-          "totalResponseTime": 1486,
+          "totalResponseTime": 2078,
           "uptime": 100,
-          "avgResponseTime": 743
+          "avgResponseTime": 693
         }
       }
     }
